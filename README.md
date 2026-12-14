@@ -1,8 +1,15 @@
 # Hi, I'm Danang 👋
 
-I'm a full-stack engineer working across frontend, backend, and infrastructure. I build things using JavaScript/TypeScript, Python, Go, Terraform, and AWS.
+I'm a full-stack engineer working across frontend, backend, and infrastructure. I build things using JavaScript/TypeScript, Python, Go, Terraform, and AWS. I am now focusing on building AI applications. I built my own Dekstop App AI Agent for software engineering task - [Capri](https://capri-code.com/).
 
 ## 🚀 Featured Work
+
+### [Capri - Desktop AI Agent Harness for SWE]
+
+Website: https://capri-code.com/
+Github: https://github.com/danangan/capri.code
+
+[TODO: Add some description here]
 
 ### [Knowledge Base - A RAG-powered chatbot with file management](https://github.com/danangan/knowledge-base)
 
