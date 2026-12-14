@@ -1,15 +1,23 @@
 # Hi, I'm Danang 👋
 
-I'm a full-stack engineer working across frontend, backend, and infrastructure. I build things using JavaScript/TypeScript, Python, Go, Terraform, and AWS. I am now focusing on building AI applications. I built my own Dekstop App AI Agent for software engineering task - [Capri](https://capri-code.com/).
+I'm a full-stack engineer working across frontend, backend, and infrastructure. I build things using JavaScript/TypeScript, Python, Go, Terraform, and AWS. I'm currently focused on building AI applications, including [Capri](https://capri-code.com/), my own desktop AI agent for software engineering tasks.
 
 ## 🚀 Featured Work
 
-### [Capri - Desktop AI Agent Harness for SWE]
+### [Capri - A desktop AI agent harness for software engineering](https://github.com/danangan/capri.code)
 
-Website: https://capri-code.com/
-Github: https://github.com/danangan/capri.code
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?logo=tauri&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
-[TODO: Add some description here]
+Website: [capri-code.com](https://capri-code.com/)
+
+A macOS desktop app for handing off routine engineering work to AI agents: fixing bugs, bumping dependencies, reviewing pull requests, and even automating your feature development workflow. It's built with Tauri (React UI and a Rust shell) on top of a Go API and worker, with SQLite for storage, and works with any OpenAI-compatible model.
+
+For security, each agent runs in its own Lima sandbox VM, and all data and secrets are stored encrypted.
 
 ### [Knowledge Base - A RAG-powered chatbot with file management](https://github.com/danangan/knowledge-base)
 
